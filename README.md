@@ -1,16 +1,25 @@
- Hi there 👋
+### Hi there 👋
 
-My name is Keagan, and I'm an aspiring Ethical Hacker interested in sharing some of my projects with you and including detailed write-ups on:
- Completed Cyber-projects and expired HTB Labs
+My name is **Keagan**. I'm a **CCNA** and **CompTIA A+** certified IT & cybersecurity enthusiast sharing my networking labs and SIEM projects.
 
-- 🔭 My CyberSecurity Projects below:
-  
-  - hackthebox: KeagsLev
-  - 📫 Keags.levsec@gmail.com
+- 🔭 **My Projects & Labs:**
+  - 🛡️ [**Elastic SIEM Lab**](https://github.com) – Elastic Stack SIEM + Azure Kali Linux log forwarding & threat querying
+  - 🌐 **Enterprise Network & Linux Lab** – OSPF, VLANs, STP, ACLs, NAT & Linux CLI
+- 📫 **Reach me:** keags.levsec@gmail.com
 
+### Tech & Languages I've worked with:
 
-<h3 align="left">Tech & Languages I've worked with:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="left">
+  <img src="https://simpleicons.org" alt="Cisco CCNA" title="Cisco CCNA" width="45" height="45"/>
+  <img src="https://simpleicons.org" alt="Wireshark" title="Wireshark" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Azure" title="Azure" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Docker" title="Docker" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Elastic Stack" title="Elastic Stack" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="JavaScript" title="JavaScript" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Linux" title="Linux" width="40" height="40"/>
+  <img src="https://jsdelivr.net" alt="Python" title="Python" width="40" height="40"/>
+</p>
+
 
 
   
