@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-My name is **Keagan**. I'm a **CCNA** and **CompTIA A+** certified IT & cybersecurity enthusiast sharing my networking labs and SIEM projects.
+My name is **Keagan**. I'm a **CCNA** certified networking & cybersecurity enthusiast who enjoys building enterprise network topologies, automating workflows, and hunting threats in home labs.
 
 - 🔭 **My Projects & Labs:**
   - 🛡️ [**Elastic SIEM Lab**](https://github.com) – Elastic Stack SIEM + Azure Kali Linux log forwarding & threat querying
@@ -10,6 +10,10 @@ My name is **Keagan**. I'm a **CCNA** and **CompTIA A+** certified IT & cybersec
 ### Tech & Languages I've worked with:
 - **Networking & Security:** Cisco (CCNA), Wireshark, Elastic Stack (SIEM), Linux CLI
 - **Cloud, Containers & Code:** Microsoft Azure, Docker, Python, JavaScript
+
+---
+
+💡 *Always learning, breaking things in labs, and building them back stronger — feel free to check out my repos or reach out!*
 
 
   
